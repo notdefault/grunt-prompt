@@ -47,6 +47,7 @@ module.exports = function (grunt) {
                             config: 'echo.list',
                             type: 'list',
                             message: 'Choose an item from a list, returns the value',
+                            wait: 5000,
                             choices: [
                                 { name: chalk.white('White') },
                                 { name: chalk.grey('Grey') },
